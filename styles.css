@@ -76,7 +76,7 @@ p { margin: 0; text-wrap: pretty; }
 .film-index button:hover { background: var(--ink); }
 
 /* ---- productos: tira horizontal ---- */
-.strip { display: flex; gap: 18px; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; padding: 40px max(20px, calc((100% - var(--max)) / 2 + 20px)) 8px; scrollbar-width: thin; scrollbar-color: rgba(255, 255, 255, .25) transparent; }
+.strip { scroll-padding-inline: max(20px, calc((100% - var(--max)) / 2 + 20px)); display: flex; gap: 18px; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; padding: 40px max(20px, calc((100% - var(--max)) / 2 + 20px)) 8px; scrollbar-width: thin; scrollbar-color: rgba(255, 255, 255, .25) transparent; }
 .strip figure { flex: 0 0 min(78vw, 440px); margin: 0; scroll-snap-align: start; display: grid; gap: 14px; }
 .strip img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--r); }
 .strip figcaption { display: grid; gap: 4px; padding-right: 12px; }

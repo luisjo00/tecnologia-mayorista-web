@@ -4,10 +4,10 @@
 /* ===== DATOS DEL NEGOCIO (edita aquí) ===== */
 const NEGOCIO = {
   nombre: 'Tecnología Mayorista',
-  whatsapp: '573169823916',            // WhatsApp publicado en su web (mismo chat con Luis)
+  whatsapp: '573134308017',            // WhatsApp de Luis: propuesta sin encargo (su decisión)
   mensajes: {
-    general: 'Hola Tecnología Mayorista, vi la página de mayoristas y quiero información.',
-    mayorista: 'Hola Tecnología Mayorista, quiero activar mi perfil mayorista y conocer los precios por caja.',
+    general: 'Hola Luis, vi la propuesta de página web de Tecnología Mayorista y quiero saber más.',
+    mayorista: 'Hola Luis, vi la propuesta de página web de Tecnología Mayorista y quiero saber más.',
   },
   tienda: 'https://www.tecnologiamayorista.com/',
   mapa: 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent('Cra. 22 # 13-20, Bogotá'),
